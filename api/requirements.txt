@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pydantic
+scikit-learn
+lightgbm
+joblib
+requests
+python-dotenv
